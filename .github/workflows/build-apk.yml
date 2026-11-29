@@ -21,7 +21,7 @@ jobs:
           java-version: '17'
 
       - name: Extract project
-        run: unzip -o IMDbPlay-Android-CloudBuild.zip
+        run: unzip -o IMDbPlay-Android-with-icon.zip
 
       - name: Fix Android configuration
         working-directory: IMDbPlay-Android
